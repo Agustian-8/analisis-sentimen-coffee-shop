@@ -1,0 +1,7 @@
+n_neighbors,weights,metric,Akurasi CV (%)
+3,distance,euclidean,77.28
+5,distance,euclidean,76.36
+7,distance,euclidean,75.53
+9,distance,euclidean,74.89
+11,distance,euclidean,74.43
+13,distance,manhattan,74.24

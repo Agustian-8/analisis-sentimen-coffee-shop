@@ -1,0 +1,39 @@
+{
+    "tfidf_params": {
+        "max_features": 2500,
+        "min_df": 2,
+        "max_df": 0.8,
+        "ngram_range": [
+            1,
+            2
+        ],
+        "sublinear_tf": true,
+        "use_idf": true,
+        "smooth_idf": true
+    },
+    "nb_best_params": {
+        "alpha": 0.1,
+        "fit_prior": false
+    },
+    "nb_cv_score": 0.7635902422525683,
+    "knn_best_params": {
+        "n_neighbors": 3,
+        "weights": "distance",
+        "metric": "euclidean"
+    },
+    "knn_cv_score": 0.7728110599078342,
+    "nb_test_accuracy": 0.75,
+    "knn_test_accuracy": 0.7941176470588235,
+    "class_weights": {
+        "0": 2.058712121212121,
+        "1": 1.9908424908424909,
+        "2": 0.4970278920896205
+    },
+    "total_data": 1359,
+    "total_data_latih": 1087,
+    "total_data_uji": 272,
+    "nb_training_time": 0.2812521457672119,
+    "knn_training_time": 3.276007652282715,
+    "jumlah_fitur_tfidf": 1706,
+    "sparsitas": 0.0
+}
